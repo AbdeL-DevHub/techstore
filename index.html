@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Website</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navigation">
+        <h1 class="home"><i class="fa-brands fa-xing"></i><a href="index.html"> TECHSTORE</a></h1>
+        <div class="nav-mid">
+          <ul class="navbar">
+            <li><a href="#products">Products</a></li>
+            <li><a href="">Support</a></li>
+            <li><a href="">Contact</a></li>
+            <li><a href="">About</a></li>
+          </ul>
+          <input
+            type="search"
+            placeholder="Search for products..."
+            id="search"
+          />
+        </div>
+        <div class="user-section">
+          <i class="fa-solid fa-user"></i>
+          <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </nav>
+    </header>
+    <div class="hero">
+      <h1 class="hero-heading">
+        Find Your Next <span class="accent">Upgrade.</span>
+      </h1>
+      <p>Premium hardware. Better performance.</p>
+      <button class="shop">Shop Now <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+    <div class="sidebar-left">
+      <div class="categories">
+        <h4><i class="fa-solid fa-layer-group"></i> Categories</h4>
+        <span><i class="fa-solid fa-microchip"></i> Processors</span>
+        <span><i class="fa-solid fa-vr-cardboard"></i> Graphics Cards</span>
+        <span><i class="fa-solid fa-memory"></i> Memory</span>
+        <span><i class="fa-solid fa-hard-drive"></i> Storage</span>
+        <span><i class="fa-solid fa-microchip"></i> Motherboards</span>
+        <span><i class="fa-solid fa-fan"></i> Cooling</span>
+        <span><i class="fa-solid fa-computer-mouse"></i> Peripherals</span>
+      </div>
+      <div class="brands-section">
+        <fieldset class="brands">
+          <legend><i class="fa-solid fa-tag"></i> Brands</legend>
+          <div class="intel">
+            <input type="checkbox" id="intel" />
+            <label for="intel">Intel</label>
+          </div>
+          <div class="amd">
+            <input type="checkbox" id="amd" />
+            <label for="amd">AMD</label>
+          </div>
+          <div class="nvidia">
+            <input type="checkbox" id="nvidia" />
+            <label for="nvidia">NVIDIA</label>
+          </div>
+          <div class="samsung">
+            <input type="checkbox" id="samsung" />
+            <label for="samsung">Samsung</label>
+          </div>
+          <div class="crucial">
+            <input type="checkbox" id="crucial" />
+            <label for="crucial">Crucial</label>
+          </div>
+        </fieldset>
+      </div>
+    </div>
+    <div class="sidebar-right">
+      <div class="cart">
+        <div>Your Cart</div>
+        <div class="count">2</div>
+      </div>
+      <div class="cart-gpu">
+        <div class="image-wrapper">
+          <img src="assets/gpu.png" height="100"/>
+        </div>
+        <div class="data">
+          <span>GeForce RTX 3080</span>
+          <span>$699</span>
+          <span>- 1 + <i class="fa-solid fa-trash-can"></i></span>
+        </div>
+      </div>
+      <div class="cart-cpu">
+        <div class="image-wrapper">
+          <img src="assets/cpu.png" height="100"/>
+        </div>
+        <div class="data">
+          <span>AMD Ryzen 7 7700</span>
+          <span>$299</span>
+          <span>- 1 + <i class="fa-solid fa-trash-can"></i></span>
+        </div>
+      </div>
+      <div class="subtotal">
+        <div class="total">
+          <span class="sub">Subtotal</span>
+          <span class="price">$1,000</span>
+        </div>
+        <div class="cta">
+          <button class="checkout">Checkout <i class="fa-solid fa-arrow-right"></i></button>
+          <button class="view-cart">View Cart</button>
+        </div>
+      </div>
+    </div>
+    <main class="main-content" id="products">
+      <h2 class="main-content-heading">Featured Products</h2>
+      <div class="cards">
+        <div class="gpu card">
+          <img src="assets/gpu.png" width="300" />
+          <h4>Geforce RTX 3080</h4>
+          <span class="price">$699</span>
+          <span class="stock"><i class="fa-solid fa-circle"></i> In stock</span>
+          <button class="buy">
+            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+          </button>
+        </div>
+        <div class="cpu card">
+          <img src="assets/cpu.png" width="300" />
+          <h4>AMD Ryzen 7 7700</h4>
+          <span class="price">$299</span>
+          <span class="stock"><i class="fa-solid fa-circle"></i> In stock</span>
+          <button class="buy">
+            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+          </button>
+        </div>
+        <div class="ram card">
+          <img src="assets/ram.avif" width="300" />
+          <h4>TEAMGROUP DDR5 32GB</h4>
+          <span class="price">$549</span>
+          <span class="stock"><i class="fa-solid fa-circle"></i> In stock</span>
+          <button class="buy">
+            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+          </button>
+        </div>
+        <div class="ssd card">
+          <img src="assets/ssd.webp" width="300" />
+          <h4>WD Black SN7100 1TB</h4>
+          <span class="price">$200</span>
+          <span class="stock"><i class="fa-solid fa-circle"></i> In stock</span>
+          <button class="buy">
+            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+          </button>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="shipping">
+        <i class="fa-solid fa-truck"></i>
+        <div class="service">
+          <h4>Free Shipping</h4>
+          <p>On orders over $100</p>
+        </div>
+      </div>
+      <div class="payment">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div class="service">
+          <h4>Secure Payment</h4>
+          <p>Your data is safe</p>
+        </div>
+      </div>
+      <div class="support">
+        <i class="fa-solid fa-headset"></i>
+        <div class="service">
+          <h4>24/7 Support</h4>
+          <p>We're here to help</p>
+        </div>
+      </div>
+      <div class="returns">
+        <i class="fa-solid fa-arrow-rotate-left"></i>
+        <div class="service">
+          <h4>Easy returns</h4>
+          <p>30-day returns</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
